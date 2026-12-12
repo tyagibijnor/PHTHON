@@ -16,11 +16,3 @@ class Employee:
     @staticmethod
     def greet():
         print("Welcome to our Company")
-
-
-Emp1 = Employee("Sam", 200000)
-
-Emp1.info()
-Emp1.info("Mumbai")
-Employee.get_department()
-Employee.greet()

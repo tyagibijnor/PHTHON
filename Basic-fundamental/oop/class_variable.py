@@ -1,3 +1,4 @@
+
 class Student:
 
     department = ["IT", "Operations", "Support"]
@@ -11,15 +12,14 @@ class Student:
         print(f"{self.name} study {study_hours} hours daily.")
 
 
-S1 = Student("Tom", 20, 2000)
+if __name__ == "__main__":
 
-help(S1)
-help(Student)
+    s1 = Student("Tom", 20, 2000)
 
-print(S1.__dict__)
-{"name": "Tom", "age": 20, "salary": 2000}
+    help(s1)
+    help(Student)
 
-print(S1.department)
-["IT", "Operations", "Support"]
+    print(s1.__dict__)
+    print(s1.department)
 
-S1.study(4)
+    s1.study(4)

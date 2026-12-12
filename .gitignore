@@ -52,4 +52,8 @@ outputs/
 # Ignore a specific file
 test.py
 
+# Personal learning notes
+/Learning-notes/
 
+# Personal Python assignments
+/assignments/
